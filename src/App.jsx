@@ -201,7 +201,7 @@ const App = () => {
       React 상태 관리 실습: Prop Drilling vs. Context API
       </h1>
 
-      {/* AppContext.Provider를 통해 모든 하위 컴포넌트에 전역 상태를 제공합니다. */}
+      {/* AppContext.Provider를 통해 모든 하위 컴포넌트에 전역 상태를 제공. */}
       <AppContext.Provider value={contextValue}>
 
       <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
@@ -229,7 +229,7 @@ const App = () => {
       </div>
       </div>
 
-      {/* 3. API 실습 컴포넌트 (전역 상태에 API 결과 저장) */}
+      {/* 3. API 컴포넌트 실습 (전역 상태에 API 결과 저장) */}
       <div className="max-w-3xl mx-auto mt-12">
       <UserProfileDisplay />
       </div>
@@ -237,7 +237,7 @@ const App = () => {
       </AppContext.Provider>
 
       <div className="mt-16 text-center text-sm opacity-60 dark:text-gray-400">
-      버튼을 클릭하여 Prop Drilling과 Context API의 동작 방식(테마 변경) 및 API 데이터 관리 방식(사용자 정보 로딩)을 비교해 보세요.
+      버튼을 클릭하여 Prop Drilling과 Context API의 동작 방식(테마 변경) 및 API 데이터 관리 방식(사용자 정보 로딩)을 비교할것
       </div>
       </div>
   );
